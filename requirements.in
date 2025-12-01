@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+pwdlib[argon2]
+psycopg[binary]
+pandas
+numpy
+scikit-learn
+joblib
+xgboost-cpu
+lightgbm
+httpx
+pytest
