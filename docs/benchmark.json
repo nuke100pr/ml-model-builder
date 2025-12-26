@@ -1,0 +1,542 @@
+[
+  {
+    "algorithm": "Logistic regression",
+    "configuration": {
+      "task": "classification",
+      "features": [
+        "months",
+        "plan",
+        "monthly_fee",
+        "tickets"
+      ],
+      "target": "churn",
+      "time": null,
+      "seed": 42,
+      "cv": false,
+      "holdout": 0.2,
+      "depth": 5,
+      "trees": 60
+    },
+    "sha256": "338ea8c1a0058c148e130ef392d52cc4575b68935304542c7d2e33533a93f8e7",
+    "versions": {
+      "scikit-learn": "1.10.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "lightgbm": "4.7.0",
+      "xgboost-cpu": "3.4.1",
+      "joblib": "1.6.0",
+      "python": "3.12.14"
+    },
+    "artifact_bytes": 1960,
+    "metrics": {
+      "labels": [
+        "no",
+        "yes"
+      ],
+      "matrix": [
+        [
+          48,
+          3
+        ],
+        [
+          8,
+          13
+        ]
+      ],
+      "classes": [
+        {
+          "label": "no",
+          "precision": 0.8571428571428571,
+          "recall": 0.9411764705882353,
+          "f1": 0.897196261682243,
+          "support": 51
+        },
+        {
+          "label": "yes",
+          "precision": 0.8125,
+          "recall": 0.6190476190476191,
+          "f1": 0.7027027027027027,
+          "support": 21
+        }
+      ],
+      "native": [
+        [
+          "number__tickets",
+          2.540271307425094
+        ],
+        [
+          "number__monthly_fee",
+          1.3185709592906703
+        ],
+        [
+          "number__months",
+          1.0278678742675837
+        ],
+        [
+          "category__plan_South",
+          0.26175714280189744
+        ],
+        [
+          "category__plan_Central",
+          0.23666879467270477
+        ],
+        [
+          "category__plan_North",
+          0.011327805195035769
+        ]
+      ],
+      "permutation": [
+        [
+          "tickets",
+          0.1388888888888889
+        ],
+        [
+          "months",
+          0.0625
+        ],
+        [
+          "monthly_fee",
+          0.0625
+        ],
+        [
+          "plan",
+          0.0
+        ]
+      ],
+      "scores": {
+        "accuracy": 0.8472222222222222,
+        "precision": 0.8348214285714286,
+        "recall": 0.7801120448179272,
+        "f1": 0.7999494821924729,
+        "auc": 0.9178338001867414
+      },
+      "train_rows": 288,
+      "validation_rows": 72,
+      "split_hash": "8b276d81e77bf7db0fbcc83cf196bb2ef12f69f8a385efe7ee965433ab2b6e31",
+      "preprocess_s": 0.007138270999803353,
+      "fit_s": 0.002808956000080798,
+      "batch_ms": 2.893441000196617,
+      "rows_s": 24883.86664705014,
+      "peak_mb": 155.8828125
+    },
+    "single": {
+      "mean_ms": 4.527633660027277,
+      "p50_ms": 3.543302500020218,
+      "p95_ms": 5.291205549769983,
+      "p99_ms": 10.887941030337402,
+      "rows_per_second": 220.8659257988588
+    },
+    "batch32": {
+      "mean_ms": 3.785230029993727,
+      "p50_ms": 3.6002615001962113,
+      "p95_ms": 4.93183910029984,
+      "p99_ms": 5.378069530243017,
+      "rows_per_second": 8453.911584351727
+    }
+  },
+  {
+    "algorithm": "Random forest",
+    "configuration": {
+      "task": "classification",
+      "features": [
+        "months",
+        "plan",
+        "monthly_fee",
+        "tickets"
+      ],
+      "target": "churn",
+      "time": null,
+      "seed": 42,
+      "cv": false,
+      "holdout": 0.2,
+      "depth": 5,
+      "trees": 60
+    },
+    "sha256": "338ea8c1a0058c148e130ef392d52cc4575b68935304542c7d2e33533a93f8e7",
+    "versions": {
+      "scikit-learn": "1.10.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "lightgbm": "4.7.0",
+      "xgboost-cpu": "3.4.1",
+      "joblib": "1.6.0",
+      "python": "3.12.14"
+    },
+    "artifact_bytes": 50705,
+    "metrics": {
+      "labels": [
+        "no",
+        "yes"
+      ],
+      "matrix": [
+        [
+          47,
+          4
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "classes": [
+        {
+          "label": "no",
+          "precision": 0.8245614035087719,
+          "recall": 0.9215686274509803,
+          "f1": 0.8703703703703703,
+          "support": 51
+        },
+        {
+          "label": "yes",
+          "precision": 0.7333333333333333,
+          "recall": 0.5238095238095238,
+          "f1": 0.6111111111111112,
+          "support": 21
+        }
+      ],
+      "native": [
+        [
+          "number__tickets",
+          0.4872123662241846
+        ],
+        [
+          "number__monthly_fee",
+          0.2699584127450345
+        ],
+        [
+          "number__months",
+          0.20275527764196408
+        ],
+        [
+          "category__plan_South",
+          0.0165073065329322
+        ],
+        [
+          "category__plan_North",
+          0.013792521135684795
+        ],
+        [
+          "category__plan_Central",
+          0.009774115720199764
+        ]
+      ],
+      "permutation": [
+        [
+          "tickets",
+          0.125
+        ],
+        [
+          "monthly_fee",
+          0.027777777777777846
+        ],
+        [
+          "months",
+          0.02083333333333337
+        ],
+        [
+          "plan",
+          -0.020833333333333315
+        ]
+      ],
+      "scores": {
+        "accuracy": 0.8055555555555556,
+        "precision": 0.7789473684210526,
+        "recall": 0.7226890756302521,
+        "f1": 0.7407407407407407,
+        "auc": 0.8870214752567693
+      },
+      "train_rows": 288,
+      "validation_rows": 72,
+      "split_hash": "8b276d81e77bf7db0fbcc83cf196bb2ef12f69f8a385efe7ee965433ab2b6e31",
+      "preprocess_s": 0.0070120459999998275,
+      "fit_s": 0.06922793300009289,
+      "batch_ms": 7.411273999878176,
+      "rows_s": 9714.928904420954,
+      "peak_mb": 155.2578125
+    },
+    "single": {
+      "mean_ms": 6.18492810999669,
+      "p50_ms": 6.008722999922611,
+      "p95_ms": 7.620265849800489,
+      "p99_ms": 9.008133129782438,
+      "rows_per_second": 161.6833667611595
+    },
+    "batch32": {
+      "mean_ms": 6.921194629981073,
+      "p50_ms": 6.425602500030436,
+      "p95_ms": 9.3885747997092,
+      "p99_ms": 11.29216605985679,
+      "rows_per_second": 4623.479285119815
+    }
+  },
+  {
+    "algorithm": "LightGBM",
+    "configuration": {
+      "task": "classification",
+      "features": [
+        "months",
+        "plan",
+        "monthly_fee",
+        "tickets"
+      ],
+      "target": "churn",
+      "time": null,
+      "seed": 42,
+      "cv": false,
+      "holdout": 0.2,
+      "depth": 5,
+      "trees": 60
+    },
+    "sha256": "338ea8c1a0058c148e130ef392d52cc4575b68935304542c7d2e33533a93f8e7",
+    "versions": {
+      "scikit-learn": "1.10.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "lightgbm": "4.7.0",
+      "xgboost-cpu": "3.4.1",
+      "joblib": "1.6.0",
+      "python": "3.12.14"
+    },
+    "artifact_bytes": 30265,
+    "metrics": {
+      "labels": [
+        "no",
+        "yes"
+      ],
+      "matrix": [
+        [
+          44,
+          7
+        ],
+        [
+          6,
+          15
+        ]
+      ],
+      "classes": [
+        {
+          "label": "no",
+          "precision": 0.88,
+          "recall": 0.8627450980392157,
+          "f1": 0.8712871287128713,
+          "support": 51
+        },
+        {
+          "label": "yes",
+          "precision": 0.6818181818181818,
+          "recall": 0.7142857142857143,
+          "f1": 0.6976744186046512,
+          "support": 21
+        }
+      ],
+      "native": [
+        [
+          "number__monthly_fee",
+          170.0
+        ],
+        [
+          "number__months",
+          162.0
+        ],
+        [
+          "number__tickets",
+          120.0
+        ],
+        [
+          "category__plan_North",
+          29.0
+        ],
+        [
+          "category__plan_South",
+          20.0
+        ],
+        [
+          "category__plan_Central",
+          1.0
+        ]
+      ],
+      "permutation": [
+        [
+          "tickets",
+          0.11805555555555552
+        ],
+        [
+          "months",
+          0.0763888888888889
+        ],
+        [
+          "monthly_fee",
+          0.0
+        ],
+        [
+          "plan",
+          -0.013888888888888895
+        ]
+      ],
+      "scores": {
+        "accuracy": 0.8194444444444444,
+        "precision": 0.7809090909090909,
+        "recall": 0.7885154061624651,
+        "f1": 0.7844807736587612,
+        "auc": 0.9010270774976658
+      },
+      "train_rows": 288,
+      "validation_rows": 72,
+      "split_hash": "8b276d81e77bf7db0fbcc83cf196bb2ef12f69f8a385efe7ee965433ab2b6e31",
+      "preprocess_s": 0.011826978000044619,
+      "fit_s": 0.012964627999735967,
+      "batch_ms": 4.493709999678686,
+      "rows_s": 16022.39574986998,
+      "peak_mb": 161.38671875
+    },
+    "single": {
+      "mean_ms": 5.0660934399775215,
+      "p50_ms": 4.732566500024404,
+      "p95_ms": 6.9974695497421635,
+      "p99_ms": 7.440716340074721,
+      "rows_per_second": 197.3907532199874
+    },
+    "batch32": {
+      "mean_ms": 4.958187829970484,
+      "p50_ms": 4.684004999944591,
+      "p95_ms": 6.523674199956984,
+      "p99_ms": 7.947487470096354,
+      "rows_per_second": 6453.970905775567
+    }
+  },
+  {
+    "algorithm": "XGBoost",
+    "configuration": {
+      "task": "classification",
+      "features": [
+        "months",
+        "plan",
+        "monthly_fee",
+        "tickets"
+      ],
+      "target": "churn",
+      "time": null,
+      "seed": 42,
+      "cv": false,
+      "holdout": 0.2,
+      "depth": 5,
+      "trees": 60
+    },
+    "sha256": "338ea8c1a0058c148e130ef392d52cc4575b68935304542c7d2e33533a93f8e7",
+    "versions": {
+      "scikit-learn": "1.10.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "lightgbm": "4.7.0",
+      "xgboost-cpu": "3.4.1",
+      "joblib": "1.6.0",
+      "python": "3.12.14"
+    },
+    "artifact_bytes": 27751,
+    "metrics": {
+      "labels": [
+        "no",
+        "yes"
+      ],
+      "matrix": [
+        [
+          44,
+          7
+        ],
+        [
+          6,
+          15
+        ]
+      ],
+      "classes": [
+        {
+          "label": "no",
+          "precision": 0.88,
+          "recall": 0.8627450980392157,
+          "f1": 0.8712871287128713,
+          "support": 51
+        },
+        {
+          "label": "yes",
+          "precision": 0.6818181818181818,
+          "recall": 0.7142857142857143,
+          "f1": 0.6976744186046512,
+          "support": 21
+        }
+      ],
+      "native": [
+        [
+          "number__tickets",
+          0.5320761799812317
+        ],
+        [
+          "number__monthly_fee",
+          0.133793905377388
+        ],
+        [
+          "number__months",
+          0.10866383463144302
+        ],
+        [
+          "category__plan_North",
+          0.09310632944107056
+        ],
+        [
+          "category__plan_South",
+          0.08967700600624084
+        ],
+        [
+          "category__plan_Central",
+          0.042682718485593796
+        ]
+      ],
+      "permutation": [
+        [
+          "tickets",
+          0.11805555555555552
+        ],
+        [
+          "months",
+          0.020833333333333315
+        ],
+        [
+          "monthly_fee",
+          0.020833333333333315
+        ],
+        [
+          "plan",
+          0.00694444444444442
+        ]
+      ],
+      "scores": {
+        "accuracy": 0.8194444444444444,
+        "precision": 0.7809090909090909,
+        "recall": 0.7885154061624651,
+        "f1": 0.7844807736587612,
+        "auc": 0.907563025210084
+      },
+      "train_rows": 288,
+      "validation_rows": 72,
+      "split_hash": "8b276d81e77bf7db0fbcc83cf196bb2ef12f69f8a385efe7ee965433ab2b6e31",
+      "preprocess_s": 0.008837758000026952,
+      "fit_s": 0.009942665999915334,
+      "batch_ms": 5.252602999917144,
+      "rows_s": 13707.4894107047,
+      "peak_mb": 166.6484375
+    },
+    "single": {
+      "mean_ms": 5.397742679988369,
+      "p50_ms": 4.279644000007465,
+      "p95_ms": 9.119444750012914,
+      "p99_ms": 26.11681796994165,
+      "rows_per_second": 185.2626290814876
+    },
+    "batch32": {
+      "mean_ms": 4.404919429994152,
+      "p50_ms": 4.127885000116294,
+      "p95_ms": 5.927595099774408,
+      "p99_ms": 6.170264570150722,
+      "rows_per_second": 7264.60506453406
+    }
+  }
+]

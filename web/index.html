@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Modelbench · Machine learning studio</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="/app.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <template id="brand"
+      ><div class="brand">
+        <svg viewBox="0 0 40 40" width="35" height="35" aria-hidden="true">
+          <path d="M1 11L20 1L39 11L20 21Z" fill="#12b68b" />
+          <path d="M1 20L7 17L20 24L33 17L39 20L20 30Z" fill="#098d75" />
+          <path d="M1 29L7 26L20 33L33 26L39 29L20 39Z" fill="#116357" /></svg
+        >Modelbench
+      </div></template
+    >
+    <div id="alert" hidden role="alert"></div>
+    <main id="login" hidden>
+      <section class="access">
+        <div class="identity"></div>
+        <form id="auth">
+          <div class="eyebrow">Machine learning studio</div>
+          <h1>Welcome back</h1>
+          <p>Sign in to your private workspace.</p>
+          <label
+            >Email address<input
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="you@example.com"
+          /></label>
+          <label
+            >Password<input
+              name="password"
+              type="password"
+              required
+              minlength="10"
+              maxlength="150"
+              autocomplete="current-password"
+              placeholder="At least 10 characters"
+          /></label>
+          <button class="primary">Sign in →</button>
+          <div class="center">
+            <span>New to Modelbench?</span>
+            <button type="button" id="toggle">Create an account</button>
+          </div>
+        </form>
+      </section>
+      <section class="poster">
+        <div class="eyebrow">ML / From data to prediction</div>
+        <h2>Build models.<br /><i>Understand results.</i></h2>
+        <p>
+          Explore a CSV, train multiple algorithms and compare their predictions
+          in one place.
+        </p>
+        <svg
+          id="plot"
+          viewBox="0 0 550 290"
+          aria-label="Illustration of a fitted curve and scattered observations"
+          role="img"
+        >
+          <defs>
+            <pattern
+              id="grid"
+              width="50"
+              height="40"
+              patternUnits="userSpaceOnUse"
+            >
+              <path
+                d="M50 0H0V40"
+                fill="none"
+                stroke="#467271"
+                stroke-width=".9"
+              />
+            </pattern>
+          </defs>
+          <rect width="550" height="290" fill="url(#grid)" />
+          <path
+            d="M0 238 C110 238 155 130 266 149 S389 55 550 38"
+            stroke="#aceda0"
+            stroke-width="3"
+            fill="none"
+          />
+        </svg>
+        <div class="key">
+          ● &nbsp; Observations &nbsp; &nbsp; <i>━ &nbsp; Fitted curve</i>
+        </div>
+      </section>
+    </main>
+    <main id="studio" hidden>
+      <header>
+        <div class="identity"></div>
+        <nav></nav>
+        <div id="user"></div>
+        <button id="logout">Sign out</button>
+      </header>
+      <div id="page"></div>
+    </main>
+  </body>
+</html>
